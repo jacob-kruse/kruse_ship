@@ -1,0 +1,8 @@
+cache/*
+config/jellyfin/log/*
+root/data/*
+root/authentication.json
+root/pms.json
+root/settings.json
+root/urls.json
+root/xepg.json
