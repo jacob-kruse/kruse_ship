@@ -1,0 +1,408 @@
+{
+  "007afbe940480d7b804469a4225fe593": {
+    "channelNumber": "1000",
+    "name": "ACC Network (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.106:8080/USA_ACCN/index.m3u8",
+    "urlID": "007afbe940480d7b804469a4225fe593"
+  },
+  "0435a2bd6b8e1f2f3778e3c6156e57f7": {
+    "channelNumber": "1009",
+    "name": "Cartoon Network East (720p) [Not 24/7;Geo-blocked]",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
+    "urlID": "0435a2bd6b8e1f2f3778e3c6156e57f7"
+  },
+  "073284dcad36ac605bd99bb57d701116": {
+    "channelNumber": "1010",
+    "name": "Cartoon Network (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8",
+    "urlID": "073284dcad36ac605bd99bb57d701116"
+  },
+  "07d1b8f9d75c5302ca84111e97d4a122": {
+    "channelNumber": "1047",
+    "name": "SYFY (720p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.106:8080/USA_SYFY/index.m3u8",
+    "urlID": "07d1b8f9d75c5302ca84111e97d4a122"
+  },
+  "09167e47b5c0b2a7ae5073ee0e9fccd1": {
+    "channelNumber": "1020",
+    "name": "Food Network (720p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8",
+    "urlID": "09167e47b5c0b2a7ae5073ee0e9fccd1"
+  },
+  "0977e2235fd479bf914aa790a1921be0": {
+    "channelNumber": "1005",
+    "name": "BBC America (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8",
+    "urlID": "0977e2235fd479bf914aa790a1921be0"
+  },
+  "10c4b8588a59c52fd822329b322561bb": {
+    "channelNumber": "1011",
+    "name": "Cinemax Hits (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.106:8080/USA_MOREMAX/index.m3u8",
+    "urlID": "10c4b8588a59c52fd822329b322561bb"
+  },
+  "12bcae633ce966423b5b2972c8855265": {
+    "channelNumber": "1057",
+    "name": "UEFA Champions League (720p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "https://jmp2.uk/plu-677d9adfa9a51b0008497fa0.m3u8",
+    "urlID": "12bcae633ce966423b5b2972c8855265"
+  },
+  "25276ec504396db81a8ff801d86a4547": {
+    "channelNumber": "1001",
+    "name": "ACCDN (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "https://raycom-accdn-firetv.amagi.tv/playlist.m3u8",
+    "urlID": "25276ec504396db81a8ff801d86a4547"
+  },
+  "290068ff54fb65a981863305d4c97514": {
+    "channelNumber": "1014",
+    "name": "Cooking Channel (720p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.106:8080/USA_COOKING/index.m3u8",
+    "urlID": "290068ff54fb65a981863305d4c97514"
+  },
+  "41425d9da83dd6e4c7ff89d087bc3418": {
+    "channelNumber": "1034",
+    "name": "NHL Network (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "https://nhl-firetv.amagi.tv/playlist.m3u8",
+    "urlID": "41425d9da83dd6e4c7ff89d087bc3418"
+  },
+  "426df2157dbff0dc5dc798210c4a347d": {
+    "channelNumber": "1029",
+    "name": "MTV (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/mtv/index.m3u8",
+    "urlID": "426df2157dbff0dc5dc798210c4a347d"
+  },
+  "55fab299b4f406703128f11ab10894d7": {
+    "channelNumber": "1056",
+    "name": "TUDN (1080p) [Geo-blocked]",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8",
+    "urlID": "55fab299b4f406703128f11ab10894d7"
+  },
+  "5cfc3c2c8ae5d96cdb933dd1a9731e6a": {
+    "channelNumber": "1013",
+    "name": "Comedy Central (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8",
+    "urlID": "5cfc3c2c8ae5d96cdb933dd1a9731e6a"
+  },
+  "6143ea73bb098965b8e0e6d5ea6548ee": {
+    "channelNumber": "1050",
+    "name": "Tennis Channel (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.106:8080/USA_TENNIS/index.m3u8",
+    "urlID": "6143ea73bb098965b8e0e6d5ea6548ee"
+  },
+  "67427112309500ba5b5bb63f02cfab48": {
+    "channelNumber": "1007",
+    "name": "Big Ten Network (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8",
+    "urlID": "67427112309500ba5b5bb63f02cfab48"
+  },
+  "698ee76dab1809996ce3b8eeb991ae9c": {
+    "channelNumber": "1022",
+    "name": "Fox Sports 2 (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8",
+    "urlID": "698ee76dab1809996ce3b8eeb991ae9c"
+  },
+  "739f6a13c61fe9786bf9e54b9fcc2f6e": {
+    "channelNumber": "1024",
+    "name": "FXX (720p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.27:8080/USA_FXX/index.m3u8",
+    "urlID": "739f6a13c61fe9786bf9e54b9fcc2f6e"
+  },
+  "7849e2a93f74ec7fa3f8e66cd87a0c05": {
+    "channelNumber": "1046",
+    "name": "Starz West (720p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8",
+    "urlID": "7849e2a93f74ec7fa3f8e66cd87a0c05"
+  },
+  "7c8335e4db87f39ee3e65913e72b8405": {
+    "channelNumber": "1041",
+    "name": "Showtime Showcase (480p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8",
+    "urlID": "7c8335e4db87f39ee3e65913e72b8405"
+  },
+  "7d3e224ba574938bb5c26b81b1b06dd9": {
+    "channelNumber": "1040",
+    "name": "Showtime Family Zone (720p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8",
+    "urlID": "7d3e224ba574938bb5c26b81b1b06dd9"
+  },
+  "7e20799f559b35e8ef190228546f2e5e": {
+    "channelNumber": "1037",
+    "name": "Scares by Shudder (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951349/hls/playlist.m3u8?ads.xumo_channelId=99951349",
+    "urlID": "7e20799f559b35e8ef190228546f2e5e"
+  },
+  "81218e3f09814b4ecc9cbb65828d8ae1": {
+    "channelNumber": "1055",
+    "name": "truTV West (720p) [Geo-blocked]",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8",
+    "urlID": "81218e3f09814b4ecc9cbb65828d8ae1"
+  },
+  "870cd22ac074edeb95293620d37fac98": {
+    "channelNumber": "1025",
+    "name": "HBO Comedy (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8",
+    "urlID": "870cd22ac074edeb95293620d37fac98"
+  },
+  "89e8445086ef51671472bce974c64c3e": {
+    "channelNumber": "1043",
+    "name": "Starz Edge (480p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8",
+    "urlID": "89e8445086ef51671472bce974c64c3e"
+  },
+  "8a7326d00c83bc42f2f08d682ce61ffb": {
+    "channelNumber": "1048",
+    "name": "TBS East (720p) [Geo-blocked]",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8",
+    "urlID": "8a7326d00c83bc42f2f08d682ce61ffb"
+  },
+  "8b5c8dbc2bbadf09949b75398c9dda0e": {
+    "channelNumber": "1015",
+    "name": "Disney Channel (720p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8",
+    "urlID": "8b5c8dbc2bbadf09949b75398c9dda0e"
+  },
+  "8e5194c39afae2d7b1bff8a176f5080d": {
+    "channelNumber": "1052",
+    "name": "TNT East (720p) [Geo-blocked]",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8",
+    "urlID": "8e5194c39afae2d7b1bff8a176f5080d"
+  },
+  "95115fcaf6eea9880bda7cd3efb87eb6": {
+    "channelNumber": "1018",
+    "name": "ESPN 2 (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.27:8080/USA_ESPN2/index.m3u8",
+    "urlID": "95115fcaf6eea9880bda7cd3efb87eb6"
+  },
+  "954bfc8876409df157c155a9985a4abd": {
+    "channelNumber": "1053",
+    "name": "TNT West (720p) [Geo-blocked]",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8",
+    "urlID": "954bfc8876409df157c155a9985a4abd"
+  },
+  "95edde15d8c327fc320ac03c67878071": {
+    "channelNumber": "1036",
+    "name": "Reelz (720p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/reelz/index.m3u8",
+    "urlID": "95edde15d8c327fc320ac03c67878071"
+  },
+  "98e5983844a032a47d047a42a55c23dd": {
+    "channelNumber": "1006",
+    "name": "beIN SPORTS XTRA (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+    "urlID": "98e5983844a032a47d047a42a55c23dd"
+  },
+  "9b6e42cbe7f9ad23cb31e751133d3789": {
+    "channelNumber": "1026",
+    "name": "History (360p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/history/index.m3u8",
+    "urlID": "9b6e42cbe7f9ad23cb31e751133d3789"
+  },
+  "a1ceee64c86690839c92c8470f56ddd8": {
+    "channelNumber": "1012",
+    "name": "Cinemax West (720p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8",
+    "urlID": "a1ceee64c86690839c92c8470f56ddd8"
+  },
+  "a21ec2cc40c96a42e83f738d102381fa": {
+    "channelNumber": "1028",
+    "name": "MLB (720p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "https://jmp2.uk/plu-5e66968a70f34c0007d050be.m3u8",
+    "urlID": "a21ec2cc40c96a42e83f738d102381fa"
+  },
+  "a374a5cd7aacdd98a1e56818b1da5f55": {
+    "channelNumber": "1038",
+    "name": "SEC Network (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8",
+    "urlID": "a374a5cd7aacdd98a1e56818b1da5f55"
+  },
+  "a3a18ea74047e73fe79e495580a4442b": {
+    "channelNumber": "1027",
+    "name": "ION TV (720p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.106:8080/USA_ION/index.m3u8",
+    "urlID": "a3a18ea74047e73fe79e495580a4442b"
+  },
+  "af29f88a34aa3fd6f6f488a0e437ac00": {
+    "channelNumber": "1016",
+    "name": "Disney XD (720p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8",
+    "urlID": "af29f88a34aa3fd6f6f488a0e437ac00"
+  },
+  "b00546c7815bc811f9f2c9600262f7a9": {
+    "channelNumber": "1035",
+    "name": "PGA TOUR",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "https://jmp2.uk/plu-5de94dacb394a300099fa22a.m3u8",
+    "urlID": "b00546c7815bc811f9f2c9600262f7a9"
+  },
+  "b960029861948b5e6f410e8a97ba347b": {
+    "channelNumber": "1042",
+    "name": "Starz Comedy (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8",
+    "urlID": "b960029861948b5e6f410e8a97ba347b"
+  },
+  "c367577078ac5b2c1a2b1af925837161": {
+    "channelNumber": "1054",
+    "name": "truTV East (720p) [Geo-blocked]",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8",
+    "urlID": "c367577078ac5b2c1a2b1af925837161"
+  },
+  "c435e6b23ca37bcc513e13c15678ec35": {
+    "channelNumber": "1030",
+    "name": "MTV Live (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8",
+    "urlID": "c435e6b23ca37bcc513e13c15678ec35"
+  },
+  "c504543daf6d05d96e6afaec2fdb3186": {
+    "channelNumber": "1008",
+    "name": "Boomerang (720p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8",
+    "urlID": "c504543daf6d05d96e6afaec2fdb3186"
+  },
+  "ca42f3f6c3a97537082ab6df26c846bd": {
+    "channelNumber": "1002",
+    "name": "Adult Swim West (720p) [Not 24/7;Geo-blocked]",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8",
+    "urlID": "ca42f3f6c3a97537082ab6df26c846bd"
+  },
+  "cb253604349babd5a07e7be2a6896db7": {
+    "channelNumber": "1039",
+    "name": "Showtime 2 (480p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8",
+    "urlID": "cb253604349babd5a07e7be2a6896db7"
+  },
+  "ceea7e71db38b9f8874189c9c2e8d139": {
+    "channelNumber": "1019",
+    "name": "ESPNU HD (720p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8",
+    "urlID": "ceea7e71db38b9f8874189c9c2e8d139"
+  },
+  "d25f7319e39a0146688667f0c59644f9": {
+    "channelNumber": "1049",
+    "name": "TBS West (720p) [Geo-blocked]",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8",
+    "urlID": "d25f7319e39a0146688667f0c59644f9"
+  },
+  "d266aa099752e9c20c15ec41d1963fe8": {
+    "channelNumber": "1023",
+    "name": "FX (720p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.27:8080/USA_FX/index.m3u8",
+    "urlID": "d266aa099752e9c20c15ec41d1963fe8"
+  },
+  "d5697ac050de3c686c0cb0fad89aae2e": {
+    "channelNumber": "1031",
+    "name": "National Geographic Wild (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8",
+    "urlID": "d5697ac050de3c686c0cb0fad89aae2e"
+  },
+  "d73276104156147722935e9af2fe7da6": {
+    "channelNumber": "1051",
+    "name": "Tennis Channel 2 (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+    "urlID": "d73276104156147722935e9af2fe7da6"
+  },
+  "da13bff88cbd9e9c6468c02f1d939ccb": {
+    "channelNumber": "1032",
+    "name": "NBA TV (720p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.106:8080/USA_NBA/index.m3u8",
+    "urlID": "da13bff88cbd9e9c6468c02f1d939ccb"
+  },
+  "dd20a8d1d99db5d67c63b96e05f7ab39": {
+    "channelNumber": "1003",
+    "name": "Adult Swim East (720p) [Not 24/7;Geo-blocked]",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8",
+    "urlID": "dd20a8d1d99db5d67c63b96e05f7ab39"
+  },
+  "e6d4e811ccee153cc38f1f73e8259ce1": {
+    "channelNumber": "1004",
+    "name": "Animal Planet (720p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8",
+    "urlID": "e6d4e811ccee153cc38f1f73e8259ce1"
+  },
+  "e923b89b46f3b080ff4786305ab8a736": {
+    "channelNumber": "1021",
+    "name": "Fox Sports 1 (720p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8",
+    "urlID": "e923b89b46f3b080ff4786305ab8a736"
+  },
+  "eb65585060dd97555e757903e85637b1": {
+    "channelNumber": "1033",
+    "name": "NFL Network (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nfl_network/index.m3u8",
+    "urlID": "eb65585060dd97555e757903e85637b1"
+  },
+  "f547497d55e6d4e0cc6c69b4840ef95b": {
+    "channelNumber": "1017",
+    "name": "ESPN (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8",
+    "urlID": "f547497d55e6d4e0cc6c69b4840ef95b"
+  },
+  "f5a86d9bb35ba75c7fb04011b671589d": {
+    "channelNumber": "1045",
+    "name": "Starz East (720p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.27:8080/USA_STARZ/index.m3u8",
+    "urlID": "f5a86d9bb35ba75c7fb04011b671589d"
+  },
+  "fb129747734ba8da01c70f91bd922ec3": {
+    "channelNumber": "1044",
+    "name": "Starz Encore (1080p)",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8",
+    "urlID": "fb129747734ba8da01c70f91bd922ec3"
+  }
+}

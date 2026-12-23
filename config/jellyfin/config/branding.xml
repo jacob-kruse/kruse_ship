@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BrandingOptions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <LoginDisclaimer />
+  <CustomCss>.card.squareCard[data-context="livetv"][data-type="TvChannel"][data-prefix="SYF"] .cardImageContainer {
+    background-color: #522374 !important;
+}
+
+.card.squareCard[data-context="livetv"][data-type="TvChannel"][data-prefix="BBC"] .cardImageContainer,
+.card.squareCard[data-context="livetv"][data-type="TvChannel"][data-prefix="COM"] .cardImageContainer,
+.card.squareCard[data-context="livetv"][data-type="TvChannel"][data-prefix="SCA"] .cardImageContainer,
+.card.squareCard[data-context="livetv"][data-type="TvChannel"][data-prefix="FX "] .cardImageContainer,
+.card.squareCard[data-context="livetv"][data-type="TvChannel"][data-prefix="TEN"] .cardImageContainer,
+.card.squareCard[data-context="livetv"][data-type="TvChannel"][data-prefix="ADU"] .cardImageContainer,
+.card.squareCard[data-context="livetv"][data-type="TvChannel"][data-prefix="MTV LIVE"] .cardImageContainer,
+.card.squareCard[data-context="livetv"][data-type="TvChannel"][data-prefix="FXX"] .cardImageContainer {
+    background-color: #000000 !important;
+}
+
+.card.squareCard[data-context="livetv"][data-type="TvChannel"][data-prefix="NFL"]
+.cardImageContainer {
+    background-color: #01326A !important;
+}
+
+.card.squareCard[data-context="livetv"][data-type="TvChannel"][data-prefix="TUD"]
+.cardImageContainer {
+    background-color: #0D7251 !important;
+}
+
+.card.squareCard[data-context="livetv"][data-type="TvChannel"][data-prefix="TRU"]
+.cardImageContainer {
+    background-color: #BAEB21 !important;
+}
+
+.card.squareCard[data-context="livetv"][data-type="TvChannel"]
+.cardImageContainer {
+    background-color: #206842 !important;
+}
+
+.card.squareCard[data-context="livetv"][data-type="TvChannel"]
+.cardImageContainer {
+    background-color: #FFFFFF !important;
+}</CustomCss>
+  <SplashscreenEnabled>false</SplashscreenEnabled>
+</BrandingOptions>

@@ -1,0 +1,1 @@
+{"StartTimeUtc":"2026-12-22T17:19:18.3796636Z","EndTimeUtc":"2026-12-22T17:19:18.7671971Z","Status":"Completed","Name":"Refresh Channels","Key":"RefreshInternetChannels","Id":"0c9ee3a88fc15547c6852205480da1fd"}
