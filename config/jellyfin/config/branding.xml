@@ -11,7 +11,10 @@
 .card.squareCard[data-context="livetv"][data-type="TvChannel"][data-prefix="FX "] .cardImageContainer,
 .card.squareCard[data-context="livetv"][data-type="TvChannel"][data-prefix="TEN"] .cardImageContainer,
 .card.squareCard[data-context="livetv"][data-type="TvChannel"][data-prefix="ADU"] .cardImageContainer,
-.card.squareCard[data-context="livetv"][data-type="TvChannel"][data-prefix="MTV LIVE"] .cardImageContainer,
+.card.squareCard[data-context="livetv"][data-type="TvChannel"][data-prefix="CBS"] .cardImageContainer,
+.card.squareCard[data-context="livetv"][data-type="TvChannel"][data-prefix="NBC"] .cardImageContainer,
+.card.squareCard[data-context="livetv"][data-type="TvChannel"][data-prefix="FXM"] .cardImageContainer,
+.card.squareCard[data-context="livetv"][data-type="TvChannel"][data-prefix="HBO"] .cardImageContainer,
 .card.squareCard[data-context="livetv"][data-type="TvChannel"][data-prefix="FXX"] .cardImageContainer {
     background-color: #000000 !important;
 }

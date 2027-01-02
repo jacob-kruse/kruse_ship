@@ -1,5 +1,7 @@
 cache/*
 media/*
+root/backup/*
+config/jellyfin/metadata/*
 config/jellyfin/log/*
 root/data/*
 root/authentication.json

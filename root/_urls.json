@@ -6,16 +6,9 @@
     "url": "http://23.237.104.106:8080/USA_ACCN/index.m3u8",
     "urlID": "007afbe940480d7b804469a4225fe593"
   },
-  "0435a2bd6b8e1f2f3778e3c6156e57f7": {
+  "073284dcad36ac605bd99bb57d701116": {
     "channelNumber": "1009",
     "name": "Cartoon Network East (720p) [Not 24/7;Geo-blocked]",
-    "playlistID": "MX0KZMED8UQNW08AKO5S",
-    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
-    "urlID": "0435a2bd6b8e1f2f3778e3c6156e57f7"
-  },
-  "073284dcad36ac605bd99bb57d701116": {
-    "channelNumber": "1010",
-    "name": "Cartoon Network (1080p)",
     "playlistID": "MX0KZMED8UQNW08AKO5S",
     "url": "http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8",
     "urlID": "073284dcad36ac605bd99bb57d701116"
@@ -49,8 +42,8 @@
     "urlID": "10c4b8588a59c52fd822329b322561bb"
   },
   "12bcae633ce966423b5b2972c8855265": {
-    "channelNumber": "1057",
-    "name": "UEFA Champions League (720p)",
+    "channelNumber": "1058",
+    "name": "UFC",
     "playlistID": "MX0KZMED8UQNW08AKO5S",
     "url": "https://jmp2.uk/plu-677d9adfa9a51b0008497fa0.m3u8",
     "urlID": "12bcae633ce966423b5b2972c8855265"
@@ -62,12 +55,26 @@
     "url": "https://raycom-accdn-firetv.amagi.tv/playlist.m3u8",
     "urlID": "25276ec504396db81a8ff801d86a4547"
   },
+  "284f35f4e07e19186c48494fbdc7719a": {
+    "channelNumber": "1064",
+    "name": "Nickelodeon",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8",
+    "urlID": "284f35f4e07e19186c48494fbdc7719a"
+  },
   "290068ff54fb65a981863305d4c97514": {
     "channelNumber": "1014",
     "name": "Cooking Channel (720p)",
     "playlistID": "MX0KZMED8UQNW08AKO5S",
     "url": "http://23.237.104.106:8080/USA_COOKING/index.m3u8",
     "urlID": "290068ff54fb65a981863305d4c97514"
+  },
+  "2d96fd0604040f538f9a956930a70d1f": {
+    "channelNumber": "1061",
+    "name": "FXM",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODEiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M182Xzc1XzEzMzkiLCJ0cyI6MTc5NjkzMjYyODYzM30",
+    "urlID": "2d96fd0604040f538f9a956930a70d1f"
   },
   "41425d9da83dd6e4c7ff89d087bc3418": {
     "channelNumber": "1034",
@@ -258,6 +265,13 @@
     "url": "http://23.237.104.106:8080/USA_ION/index.m3u8",
     "urlID": "a3a18ea74047e73fe79e495580a4442b"
   },
+  "a4284ed2bda16c79a2b1b4240e0d0be4": {
+    "channelNumber": "1060",
+    "name": "CBS",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "https://streamer.fibernet-tv.com/USA-1521/index.m3u8",
+    "urlID": "a4284ed2bda16c79a2b1b4240e0d0be4"
+  },
   "af29f88a34aa3fd6f6f488a0e437ac00": {
     "channelNumber": "1016",
     "name": "Disney XD (720p)",
@@ -271,6 +285,20 @@
     "playlistID": "MX0KZMED8UQNW08AKO5S",
     "url": "https://jmp2.uk/plu-5de94dacb394a300099fa22a.m3u8",
     "urlID": "b00546c7815bc811f9f2c9600262f7a9"
+  },
+  "b2be33162daddd56481b8bd9d564295b": {
+    "channelNumber": "1063",
+    "name": "NBC",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://4.30.180.36:8420/nbc/index.m3u8?token=test",
+    "urlID": "b2be33162daddd56481b8bd9d564295b"
+  },
+  "b797d560b49328faefbb9e1dcac3950d": {
+    "channelNumber": "1062",
+    "name": "HBO Hits",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://4.30.180.36:8420/hbo2/index.m3u8?token=test",
+    "urlID": "b797d560b49328faefbb9e1dcac3950d"
   },
   "b960029861948b5e6f410e8a97ba347b": {
     "channelNumber": "1042",
@@ -320,6 +348,13 @@
     "playlistID": "MX0KZMED8UQNW08AKO5S",
     "url": "http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8",
     "urlID": "ceea7e71db38b9f8874189c9c2e8d139"
+  },
+  "d04e18101a86dd6386d7e7ba829ab0ff": {
+    "channelNumber": "1059",
+    "name": "ABC",
+    "playlistID": "MX0KZMED8UQNW08AKO5S",
+    "url": "http://23.237.104.27:8080/USA_ABC/index.m3u8",
+    "urlID": "d04e18101a86dd6386d7e7ba829ab0ff"
   },
   "d25f7319e39a0146688667f0c59644f9": {
     "channelNumber": "1049",

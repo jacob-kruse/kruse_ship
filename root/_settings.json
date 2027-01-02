@@ -22,18 +22,18 @@
     "m3u": {
       "MX0KZMED8UQNW08AKO5S": {
         "compatibility": {
-          "group.title": 0,
+          "group.title": 10,
           "stream.id": 0,
-          "streams": 59,
-          "tvg.id": 96
+          "streams": 66,
+          "tvg.id": 86
         },
-        "counter.download": 1,
+        "counter.download": 10,
         "counter.error": 0,
         "description": "",
         "file.source": "/m3u/main.m3u",
         "file.xteve": "MX0KZMED8UQNW08AKO5S.m3u",
         "id.provider": "MX0KZMED8UQNW08AKO5S",
-        "last.update": "2026-12-23 11:11:11",
+        "last.update": "2026-12-30 18:15:41",
         "name": "M3U",
         "provider.availability": 100,
         "tuner": 1,
@@ -44,15 +44,15 @@
       "XRWNS9CI08UGYY7C9G22": {
         "compatibility": {
           "xmltv.channels": 5548,
-          "xmltv.programs": 431944
+          "xmltv.programs": 430740
         },
-        "counter.download": 1,
+        "counter.download": 7,
         "counter.error": 0,
         "description": "",
         "file.source": "https://epg.pw/xmltv/epg_US.xml",
         "file.xteve": "XRWNS9CI08UGYY7C9G22.xml",
         "id.provider": "XRWNS9CI08UGYY7C9G22",
-        "last.update": "2026-12-23 11:11:48",
+        "last.update": "2026-12-30 17:48:49",
         "name": "XMLTV",
         "provider.availability": 100,
         "type": "xmltv"

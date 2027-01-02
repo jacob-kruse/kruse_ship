@@ -5,7 +5,7 @@
   <EnableOriginalAudioWithEncodedRecordings>false</EnableOriginalAudioWithEncodedRecordings>
   <TunerHosts>
     <TunerHostInfo>
-      <Id>ff9c6f2095d44aa9a8747564b3ec3ab0</Id>
+      <Id>45a09ee4fad1403e942b0970d94bb2f0</Id>
       <Url>192.168.1.32:34400</Url>
       <Type>hdhomerun</Type>
       <DeviceId>2026-12-667B-WHEK7G</DeviceId>
@@ -22,7 +22,7 @@
   </TunerHosts>
   <ListingProviders>
     <ListingsProviderInfo>
-      <Id>7dddc591f2ac40beac355069ce7832f5</Id>
+      <Id>383a9fcfd7244d07b048dcbe68195675</Id>
       <Type>xmltv</Type>
       <Path>http://192.168.1.32:34400/xmltv/xteve.xml</Path>
       <EnabledTuners />
